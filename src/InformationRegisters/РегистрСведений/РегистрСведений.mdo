@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="162cbc5f-3684-42df-9ba2-25fa3de3ea3d">
+  <producedTypes>
+    <selectionType typeId="374fafca-e279-4b46-a2ab-8788fd6fd202" valueTypeId="31392a97-4a7f-4937-9cff-02de92d27473"/>
+    <listType typeId="537780fd-6866-474b-84d7-8c5a22ca26df" valueTypeId="3b6e1442-29c0-47ce-88d8-afa4a33a0acf"/>
+    <managerType typeId="ec9301e5-065a-43ca-ba49-884dc7bbcca9" valueTypeId="dc831904-c195-4fc1-8a29-26f047b740d9"/>
+    <recordSetType typeId="bdb0afc2-fd2c-4611-a43e-0f486a53c285" valueTypeId="6d115118-03ff-49b6-adc5-28f9d3a7d5ef"/>
+    <recordKeyType typeId="b95ef8d8-0a19-4454-82d8-33e1567e4793" valueTypeId="01cbacb4-7aeb-45d5-8634-6bf09451e3f8"/>
+    <recordType typeId="f2be4e0f-71c3-4168-8906-2111e83df237" valueTypeId="51c6dbd3-9891-49dd-8ed7-0b3a626d5e96"/>
+    <recordManagerType typeId="fac56baf-3a74-4de6-b16d-b6244e425e95" valueTypeId="445dade2-3d72-4792-915e-28b7b99659bb"/>
+  </producedTypes>
+  <name>РегистрСведений</name>
+  <synonym>
+    <key>ru</key>
+    <value>Регистр сведений</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="7e716500-7f6c-4d4f-9533-950af089f19d">
+    <name>Ресурс</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ресурс</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <dimensions uuid="b2c7c448-efa1-47df-9bcc-6c29cf1c17ac">
+    <name>Измерение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Измерение</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>
